@@ -30,5 +30,7 @@ python -m unittest -v
 | `database.py` | SQLite storage |
 | `reports.py` | Summary report |
 | `test_student.py` | Tests |
+<img width="791" height="891" alt="image" src="https://github.com/user-attachments/assets/cd8ac85b-9065-40c0-b40c-9c312bcd65f6" />
+
 
 The `students.db` file is created automatically when the app starts.
