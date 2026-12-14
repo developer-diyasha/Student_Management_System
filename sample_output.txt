@@ -1,0 +1,134 @@
+PS C:\Users\DIYASHA BHANDARI\Desktop\student_management_system> python main.py
+
+===== Student Management System =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. Show report
+7. Exit
+Enter choice (1-7): 1
+Roll number: 101
+Name: diyasha
+Age: 20
+Course: CSE
+Student added.
+
+===== Student Management System =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. Show report
+7. Exit
+Enter choice (1-7): 2
+Roll: 101 | Name: diyasha | Age: 20 | Course: CSE
+
+===== Student Management System =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. Show report
+7. Exit
+Enter choice (1-7): 3
+Roll number to search: 101
+Roll: 101 | Name: diyasha | Age: 20 | Course: CSE
+
+===== Student Management System =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. Show report
+7. Exit
+Enter choice (1-7): 4
+Roll number to update: 102
+Student not found.
+
+===== Student Management System =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. Show report
+7. Exit
+Enter choice (1-7): 4
+Roll number to update: 101
+Press Enter to keep the old value.
+New name (diyasha): Diyasha Bhandari
+New age (20): 21
+New course (CSE): CSE
+Student updated.
+
+===== Student Management System =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. Show report
+7. Exit
+Enter choice (1-7): 5
+Roll number to delete: 101
+Student deleted.
+
+===== Student Management System =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. Show report
+7. Exit
+Enter choice (1-7): 6
+No students found.
+
+===== Student Management System =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. Show report
+7. Exit
+Enter choice (1-7): 1
+Roll number: 103
+Name: asmita
+Age: 21
+Course: BCA
+Student added.
+
+===== Student Management System =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. Show report
+7. Exit
+Enter choice (1-7): 6
+
+----- Report -----
+Total students: 1
+Average age: 21.0
+Students in each course:
+  BCA: 1
+
+===== Student Management System =====
+1. Add student
+2. View all students
+3. Search student
+4. Update student
+5. Delete student
+6. Show report
+7. Exit
+Enter choice (1-7): 7
+Goodbye!
+PS C:\Users\DIYASHA BHANDARI\Desktop\student_management_system> # Student Management System
+>> 
